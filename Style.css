@@ -1,0 +1,458 @@
+/* global styling */
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px
+}
+ .page{
+    width: 100%;
+ }
+/* ========================================================== */
+
+.header {
+    background-color: #f3f0ff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 0;
+    z-index: 1000;
+}
+
+.header .img-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header .img-name h1 {
+    font-size: 20px;
+    color: #111827;
+}
+
+.header img {
+    width: 32px;
+    height: 32px;
+    padding: 6px;
+    background-color: #7c3aed;
+    border-radius: 6px;
+}
+
+.header .header-words {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.header .header-words a {
+
+    text-decoration: none;
+    color: #1f2937;
+    font-size: 15px;
+     gap: 28px;
+}
+
+
+#home{
+    width: 100%;
+}
+
+
+
+#home .container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    padding: 90px;
+}
+
+
+#home .container img{
+    margin-left: 40%;
+    width: 70%;
+    border: solid;
+}
+
+#home .container .home-words .home-words-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#home .container .home-words .home-words-header p {
+    background-color: #8b5cf6;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin: 0;
+    margin-top: 10px;
+}
+
+#home .container .home-words .icon-1 p{
+background-color: #8b5cf6;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 100px;
+     border: solid;
+    margin: 0;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#home .container .home-words .icon-2 p{
+background-color:white;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 100px;
+    border: solid;
+    margin: 0;
+    text-align: center;
+    margin-top: 10px;
+}
+#Specifications{
+        background-color: #f3f0ff;
+            width: 100%;
+
+
+}
+
+#Specifications .container .inner .Specifications-words{
+    text-align: center;
+}
+
+
+#Specifications .container .inner .cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 20px;
+
+
+  
+}
+
+
+#Specifications .container .inner .card-1 h2{
+    padding: 10px;
+
+}
+
+#Specifications .container .inner .card-1 p{
+    padding: 10px;
+
+}
+
+
+
+#Specifications .container .inner .cards img{
+    width: 10%;
+    background-color: aqua;
+    border-radius: 20px;
+
+
+
+}
+
+#Specifications .container .inner .cards .card-1{
+    background-color: white;
+    width: 30%;
+    border-radius: 20px;
+
+
+
+}
+
+
+
+
+
+#Specifications .container .inner .explore{
+    background-color: #8b5cf6;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    
+}
+
+ #Specifications .container .inner .explore .explore-word
+{
+    color: white;
+    padding: 10px;
+
+}
+#Specifications .container .inner .explore .Explore-Accessories{
+    background-color: white;
+    width: 10%;
+    border-radius: 10px;
+    position: absolute;
+    right: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#Specifications .container .inner .explore .Explore-Accessories P{
+        color: #8b5cf6;
+        text-align: center;
+
+}
+
+#Rating-Reviews{
+    margin-top: 40px;
+        width: 100%;
+
+}
+
+
+
+#Rating-Reviews .container .inner .Rating-Reviews-words{
+    text-align: center;
+}
+
+
+
+
+
+
+#Rating-Reviews .container .inner .Rating-Reviews-fixed img{
+    width: 10px;
+}
+
+
+
+
+
+#Rating-Reviews .container .inner .Reviews-cards {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 40px;
+}
+
+
+
+
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-not-fixed img{
+    width: 30px;
+    border-radius: 20px;   
+}
+
+
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-not-fixed .cart-1{
+    border: solid;
+    border-radius: 20px;
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-not-fixed .cart-2{
+    border: solid;
+        border-radius: 20px;
+
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-not-fixed .cart-3{
+    border: solid;
+        border-radius: 20px;
+
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-not-fixed .cart-4{
+    border: solid;
+        border-radius: 20px;
+
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed {
+
+    background-color: white;
+    border: solid;
+    border-radius: 10px;
+    width: 30%;
+    height: 25%;
+    text-align: center;
+
+}
+
+
+
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed .borders .border-1{
+    background-color: white;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 100px;
+    width: 100%;
+    border: solid;
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed .borders .border-2{
+    background-color: white;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 100px;
+        width: 100%;
+            border: solid;
+
+
+}
+
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed .borders .border-3{
+    background-color: white;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 100px;
+        width: 100%;
+            border: solid;
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed .borders .border-4{
+    background-color: white;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 100px;
+    width: 100%;
+      border: solid;
+
+
+}
+
+#Rating-Reviews .container .inner .Reviews-cards .Rating-Reviews-fixed .borders .border-5{
+    background-color: white;
+    font-size: 13px;
+    border-radius: 100px;
+    width: 100%;
+     border: solid;
+
+
+}
+
+
+
+#Related-Products{
+            background-color: #f3f0ff;
+            margin-top: 20px;
+}
+
+#Related-Products .container .inner .Related-Products-words{
+    text-align: center;
+    padding: 20px;
+}
+
+
+#Related-Products .container .inner .carps{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 40px;
+}
+
+#Related-Products .container .inner .carps h2{
+    text-align: center;
+ 
+}
+
+#Related-Products .container .inner .carps img{
+    width: 100%;
+}
+
+#Related-Products .container .inner .carps-1{
+        background-color: white;
+
+}
+
+#Related-Products .container .inner .carps-2{
+        background-color: white;
+
+}
+
+#Related-Products .container .inner .carps-3{
+        background-color: white;
+
+}
+
+#Related-Products .container .inner .carps-4{
+        background-color: white;
+
+}
+
+
+#Related-Products .container .inner .carps h4{
+    background-color: #8b5cf6;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 100px;
+     border: solid;
+    margin: 0;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.Contact-me{
+    text-align: center;
+    width: 80%;
+    height: 200px;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: #0d3e6b;
+    color: white;
+    border-radius: 10px;
+    padding-top: 40px;
+
+}
+.Contact-links a{
+    color: aliceblue;
+    background-color: rgb(143, 143, 206);
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20%;
+}
+.footer {
+    text-align: center;
+    width: 80%;
+    background-color: #07192d;
+    color: white;
+    margin: 20px auto;
+    padding: 35px 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.footer a {
+    color: #4ea1ff;
+}
